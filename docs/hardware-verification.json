@@ -1,0 +1,42 @@
+{
+  "before": {
+    "game": "neon-breaker",
+    "mode": "playing",
+    "score": 0,
+    "best": 40,
+    "lives": 3,
+    "wave": 1,
+    "fps": 22.2,
+    "touch_online": true,
+    "touches": 0,
+    "lcd_id": 0,
+    "frames": 649,
+    "hits": 0,
+    "paddle_hits": 0,
+    "rule_checks": 6,
+    "worst_frame_ms": 46,
+    "slow_frames": 0
+  },
+  "after": {
+    "game": "neon-breaker",
+    "mode": "playing",
+    "score": 120,
+    "best": 120,
+    "lives": 3,
+    "wave": 1,
+    "fps": 22.2,
+    "touch_online": true,
+    "touches": 0,
+    "lcd_id": 0,
+    "frames": 988,
+    "hits": 12,
+    "paddle_hits": 11,
+    "rule_checks": 6,
+    "worst_frame_ms": 47,
+    "slow_frames": 0
+  },
+  "elapsed_seconds": 15.34,
+  "average_fps_with_monitor_closed": 22.1,
+  "new_frames_over_100ms": 0,
+  "passed": true
+}
